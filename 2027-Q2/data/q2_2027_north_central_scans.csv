@@ -1,0 +1,7 @@
+scan_date,state,lga,drug_class,method,outcome 
+2027-04-05,Kwara,Ilorin South,Antimalarial,NAFDAC_Reg,Verified 
+2027-04-12,Kwara,Ilorin West,Antibiotic,DataMatrix,Unregistered 
+2027-04-18,Niger,Minna,Antimalarial,OCR_Pack,Duplicate_Batch 
+2027-05-03,Kogi,Lokoja,Analgesic,NAFDAC_Reg,Verified 
+2027-05-19,Benue,Makurdi,Antibiotic,NAFDAC_Reg,Unregistered 
+2027-06-10,Plateau,Jos North,Antihypertensive,DataMatrix,Verified
