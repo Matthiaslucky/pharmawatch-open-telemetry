@@ -1,0 +1,14 @@
+scan_date,zone,state,lga,drug_class,method,outcome 
+2027-04-05,North-Central,Kwara,Ilorin South,Antimalarial,NAFDAC_Reg,Verified 
+2027-04-12,North-Central,Kwara,Ilorin West,Antibiotic,DataMatrix,Unregistered 
+2027-04-18,North-Central,Niger,Minna,Antimalarial,OCR_Pack,Duplicate_Batch 
+2027-05-03,North-Central,Kogi,Lokoja,Analgesic,NAFDAC_Reg,Verified 
+2027-05-19,North-Central,Benue,Makurdi,Antibiotic,NAFDAC_Reg,Unregistered 
+2027-06-10,North-Central,Plateau,Jos North,Antihypertensive,DataMatrix,Verified 
+2027-04-14,South-East,Enugu,Nsukka,Antimalarial,NAFDAC_Reg,Verified 
+2027-05-08,South-East,Anambra,Onitsha North,Antibiotic,DataMatrix,Duplicate_Batch 
+2027-05-25,South-East,Imo,Owerri Municipal,Analgesic,OCR_Pack,Verified 
+2027-06-04,South-West,Oyo,Ibadan North,Antihypertensive,DataMatrix,Verified 
+2027-06-15,South-South,Rivers,Port Harcourt,Antibiotic,NAFDAC_Reg,Unregistered 
+2027-06-22,North-West,Kano,Nassarawa,Antimalarial,DataMatrix,Verified 
+2027-06-27,North-East,Borno,Maiduguri,Analgesic,OCR_Pack,Verified
